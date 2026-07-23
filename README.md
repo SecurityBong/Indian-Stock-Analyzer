@@ -1,4 +1,4 @@
-***🚀 Terminal Based Indian Stock Analyzer (NSE/BSE Exclusive)***
+**🚀 Terminal Based Indian Stock Analyzer (NSE/BSE Exclusive)**
 
 A high-performance, command-line stock analysis tool built exclusively for the Indian equity markets (NSE/BSE). It combines verified fundamentals from Screener.in with real-time price history from Yahoo Finance to deliver deep financial diagnostic insights, risk audits, and intelligent investment verdicts.
 
